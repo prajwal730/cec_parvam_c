@@ -1,0 +1,6 @@
+- [x] Inspect current operator overloading file(s)
+- [x] Fix complex arithmetic operators in day-03/day-04/day-05/day-06/opertaor.cpp
+  - [x] Correct binary operator- (subtraction)
+  - [x] Add unary operator-()
+  - [x] Add operator==
+- [ ] Compile/run to verify output
