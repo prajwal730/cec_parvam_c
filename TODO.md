@@ -1,6 +1,4 @@
-- [x] Inspect current operator overloading file(s)
-- [x] Fix complex arithmetic operators in day-03/day-04/day-05/day-06/opertaor.cpp
-  - [x] Correct binary operator- (subtraction)
-  - [x] Add unary operator-()
-  - [x] Add operator==
-- [ ] Compile/run to verify output
+- [ ] Identify compile error(s) for library management project
+- [ ] Inspect book.h / book.cpp for mismatched names and logic
+- [ ] Update book.h and book.cpp to be consistent (class name, method names, issued flag)
+- [ ] Compile library management (main.cpp, library.cpp, book.cpp) and verify
